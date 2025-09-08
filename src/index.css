@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+html, body, #root {
+  height: 100%;
+}
+
+.container-px {
+  @apply px-4 sm:px-6 lg:px-8;
+}

@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "createdAt": "2025-09-07T09:17:49.285Z",
+    "version": 1
+  },
+  "users": [
+    {
+      "id": "23df7b4d-5497-4537-a1d1-a94ba26b3e37",
+      "name": "mahak",
+      "email": "mahakpanwar53@gmail.com",
+      "role": "student",
+      "passwordHash": "scrypt:2cd1fac02ff49034e81aab64283eff63:ac2c30a9d41c284d992dd0d042390d68c80b6b8f42336fc2608f718bc31c53adfac4afa11da77ff13ae2a03a9146e0bb9e58897579e43f4195cc0c45874da59a",
+      "createdAt": "2025-09-07T09:18:04.549Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "e824909bb016bc5a81972f6ac4901326183ad176385daacbc26a5bcb81cbdae1",
+      "userId": "23df7b4d-5497-4537-a1d1-a94ba26b3e37",
+      "createdAt": 1757236684553,
+      "expiresAt": 1757841484553
+    }
+  ],
+  "courses": [
+    {
+      "id": "81613d30-c180-4df0-b370-8bf080a396af",
+      "title": "Full-Stack Web Development Bootcamp",
+      "description": "Learn React, Node.js, Express, and databases with hands-on projects.",
+      "price": 49.99,
+      "categories": [
+        "development",
+        "web"
+      ],
+      "sections": [
+        {
+          "title": "Intro",
+          "lectures": [
+            "Welcome",
+            "Environment Setup"
+          ]
+        },
+        {
+          "title": "Backend",
+          "lectures": [
+            "Express Basics",
+            "Routing",
+            "Persistence"
+          ]
+        },
+        {
+          "title": "Frontend",
+          "lectures": [
+            "React Basics",
+            "Hooks",
+            "State Management"
+          ]
+        }
+      ],
+      "instructorId": "23df7b4d-5497-4537-a1d1-a94ba26b3e37",
+      "createdAt": "2025-09-07T09:19:13.632Z",
+      "updatedAt": "2025-09-07T09:19:13.632Z"
+    },
+    {
+      "id": "5efbb519-d7bd-49b6-84d5-c9c53cfd97d2",
+      "title": "Data Analysis with Python",
+      "description": "Pandas, NumPy, Matplotlib: analyze data and build insights.",
+      "price": 39.99,
+      "categories": [
+        "data",
+        "python"
+      ],
+      "sections": [
+        {
+          "title": "Python Refresher",
+          "lectures": [
+            "Syntax",
+            "Data Types"
+          ]
+        },
+        {
+          "title": "Pandas",
+          "lectures": [
+            "Series",
+            "DataFrames"
+          ]
+        }
+      ],
+      "instructorId": "23df7b4d-5497-4537-a1d1-a94ba26b3e37",
+      "createdAt": "2025-09-07T09:19:13.632Z",
+      "updatedAt": "2025-09-07T09:19:13.632Z"
+    }
+  ],
+  "enrollments": [],
+  "reviews": []
+}
